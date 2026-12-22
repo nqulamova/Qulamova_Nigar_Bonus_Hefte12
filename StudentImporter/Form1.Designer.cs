@@ -37,7 +37,7 @@
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(70, 116);
+            this.button1.Location = new System.Drawing.Point(70, 152);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(211, 51);
             this.button1.TabIndex = 0;
@@ -52,13 +52,13 @@
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.RowHeadersWidth = 82;
             this.dataGridView1.RowTemplate.Height = 33;
-            this.dataGridView1.Size = new System.Drawing.Size(629, 318);
+            this.dataGridView1.Size = new System.Drawing.Size(683, 268);
             this.dataGridView1.TabIndex = 1;
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(82, 614);
+            this.label1.Location = new System.Drawing.Point(65, 531);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(86, 25);
             this.label1.TabIndex = 2;
@@ -68,10 +68,11 @@
             // 
             this.listBox1.FormattingEnabled = true;
             this.listBox1.ItemHeight = 25;
-            this.listBox1.Location = new System.Drawing.Point(753, 236);
+            this.listBox1.Location = new System.Drawing.Point(759, 226);
             this.listBox1.Name = "listBox1";
-            this.listBox1.Size = new System.Drawing.Size(264, 304);
+            this.listBox1.Size = new System.Drawing.Size(350, 204);
             this.listBox1.TabIndex = 3;
+            this.listBox1.SelectedIndexChanged += new System.EventHandler(this.listBox1_SelectedIndexChanged);
             // 
             // Form1
             // 
