@@ -1,0 +1,36 @@
+﻿[
+  {
+    "Name": "Aysel Hesenova",
+    "Age": "19",
+    "Email": "aysel@mail.com"
+  },
+  {
+    "Name": "Resad Memmedov",
+    "Age": "20",
+    "Email": "rashad@mail.com"
+  },
+  {
+    "Name": "Nigar Aliyeva",
+    "Age": "abc",
+    "Email": "nigar@mail.com"
+  },
+  {
+    "Name": "Elcin Quliyev",
+    "Age": "17",
+    "Email": "elchin@mail.com"
+  },
+  {
+    "Name": "Leyla Bayramova",
+    "Age": "200",
+    "Email": "leyla@mail.com"
+  },
+  {
+    "Name": "Resad Memmedov",
+    "Age": "21",
+    "Email": "rashad@mail.com"
+  },
+  {
+    "Name": "Kamran Huseynov",
+    "Age": "22"
+  }
+]
